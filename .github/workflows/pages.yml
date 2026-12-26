@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir output
           cp -R assets index.html manager meeting visit NOTICE.txt output/
-          cat bundle/part-* | gzip -dc > output/assets/index-CvlMeh16.js
+          cat bundle/part-* | gzip -dc > output/assets/index-C1vjC_ue.js
           sha256sum -c bundle/checksum
       - uses: actions/upload-pages-artifact@v3
         with:
